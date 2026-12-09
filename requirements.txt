@@ -1,2 +1,5 @@
 streamlit
 sympy
+matplotlib
+numpy
+python-docx
